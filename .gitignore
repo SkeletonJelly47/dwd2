@@ -1,0 +1,14 @@
+2_01/log.txt
+2_03-10/database/
+node_modules/
+
+# Devenv
+.devenv*
+devenv.local.nix
+devenv.local.yaml
+
+# direnv
+.direnv
+
+# pre-commit
+.pre-commit-config.yaml
