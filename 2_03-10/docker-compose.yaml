@@ -23,3 +23,12 @@ services:
       POSTGRES_PASSWORD: postgres
     volumes:
       - ./database:/var/lib/postgresql
+  nginx:
+    image: nginx
+    ports:
+      - 8000:80
+    volumes:
+      - ./templates:/etc/nginx/templates/
+    environment:
+      NGINX_FRONTEND_URL: frontend
+      NGINX_BACKEND_URL: backend
